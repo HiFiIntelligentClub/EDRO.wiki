@@ -1,4 +1,4 @@
-## 0.Functions
+## 0.Functions EDRO.SOT/System/0.Functions/
 ### 0.strNDigit.php - Функции нулевого уровня. Доступны по всему проекту.
 ### 1.RequestsFilter.php - Разрешение доступа к функциям проекта. Состоит из 2х частей: 1) Находится в файле 0.strNDigit.php arrAllEventIncomingParametrsDefault(), в котором хранятся все разрешения и ограничения использующиеся или запланированные в проекте. и 
 
